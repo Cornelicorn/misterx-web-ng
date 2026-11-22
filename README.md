@@ -11,7 +11,8 @@ in users, and the SSO login from the app `volucra_base`. Both are in the
 package [volucra-django-base](https://pypi.org/project/volucra-django-base/)
 from PyPI.
 
-Mister X needs Python 3.12 (Ubuntu 24.04) or newer.
+Mister X needs Python 3.12 (Ubuntu 24.04) or newer. Dependabot updates
+`uv.lock` weekly.
 
 ## Example data
 
