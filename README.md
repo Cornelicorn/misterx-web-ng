@@ -5,6 +5,12 @@ points and tasks as the leader of the game.
 
 ## Dependencies
 
+The layout, the generic pages, the theme switcher and the account pages come
+from the app `tabler_ui`, the user preferences, which keep the theme of logged
+in users, and the SSO login from the app `volucra_base`. Both are in the
+package [volucra-django-base](https://pypi.org/project/volucra-django-base/)
+from PyPI.
+
 Mister X needs Python 3.12 (Ubuntu 24.04) or newer.
 
 ## Example data
