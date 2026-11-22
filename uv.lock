@@ -782,6 +782,7 @@ dependencies = [
     { name = "python-magic" },
     { name = "social-auth-app-django" },
     { name = "uwsgi" },
+    { name = "volucra-django-base" },
 ]
 
 [package.dev-dependencies]
@@ -806,6 +807,7 @@ requires-dist = [
     { name = "python-magic", specifier = ">=0.4.27" },
     { name = "social-auth-app-django", specifier = ">=5.4.3" },
     { name = "uwsgi", specifier = ">=2.0.28" },
+    { name = "volucra-django-base", specifier = ">=0.1.0" },
 ]
 
 [package.metadata.requires-dev]
@@ -1279,3 +1281,19 @@ name = "uwsgi"
 version = "2.0.31"
 source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/9f/49/2f57640e889ba509fd1fae10cccec1b58972a07c2724486efba94c5ea448/uwsgi-2.0.31.tar.gz", hash = "sha256:e8f8b350ccc106ff93a65247b9136f529c14bf96b936ac5b264c6ff9d0c76257", size = 822796, upload-time = "2025-10-11T19:17:28.794Z" }
+
+[[package]]
+name = "volucra-django-base"
+version = "0.1.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "crispy-bootstrap5" },
+    { name = "django" },
+    { name = "django-crispy-forms" },
+    { name = "django-filter" },
+    { name = "django-tables2" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/fd/90/cf521d4f014360d83634e826be9d9d19b3cafffe1be07da2fecc35a81c4c/volucra_django_base-0.1.0.tar.gz", hash = "sha256:91b2cf3e259f551072d0404da6b061463aad5c68db283b869f196f18fb1faad3", size = 1372145, upload-time = "2026-11-29T17:42:16.973Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/86/26/98f80901a69cf33906eaab7c71e5b7fc2f3888a98a25d36902391091f022/volucra_django_base-0.1.0-py3-none-any.whl", hash = "sha256:3e0e5ec82aaf01ce33623b2132c0715dd8f18bdf46416e5a202635463659b919", size = 1306244, upload-time = "2026-11-29T17:42:15.678Z" },
+]
