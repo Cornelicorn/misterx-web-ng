@@ -3,6 +3,10 @@
 Provides a WebUI for a Mister X game, currently provides the ability to manage
 points and tasks as the leader of the game.
 
+## Dependencies
+
+Mister X needs Python 3.12 (Ubuntu 24.04) or newer.
+
 ## Example data
 
 `src/misterx/fixtures` contains example data for development: players and
