@@ -3,7 +3,7 @@ name = "mister-x-web-ng"
 version = "0.1.0"
 description = "WebApp to use for running a MisterX game"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 dependencies = [
     "crispy-bootstrap5>=2024.10",
     "django>=5.1.7",
