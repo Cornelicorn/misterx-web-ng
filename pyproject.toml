@@ -14,7 +14,7 @@ dependencies = [
     "django-tables2>=3.0.1,<4",
     "psycopg2-binary>=2.9.13,<2.10",
     "python-magic>=0.4.27,<0.5",
-    "social-auth-app-django>=7.2.0,<8",
+    "social-auth-app-django>=7.2.0,<9",
     "uwsgi>=2.0.31,<2.1",
     "volucra-django-base>=0.1.0,<0.2",
 ]
