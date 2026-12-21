@@ -197,7 +197,7 @@ CRISPY_TEMPLATE_PACK = tabler_ui_defaults.CRISPY_TEMPLATE_PACK
 
 TABLER_UI_SITE_NAME = "Mister X"
 
-FORM_RENDERER = "django.forms.renderers.TemplatesSetting"
+FORM_RENDERER = "misterx.renderers.FormRenderer"
 
 MEDIA_ROOT = getattr(local_settings, "MEDIA_ROOT", BASE_DIR / "media")
 
