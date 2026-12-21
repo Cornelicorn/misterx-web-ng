@@ -16,7 +16,7 @@ dependencies = [
     "python-magic>=0.4.27,<0.5",
     "social-auth-app-django>=7.2.0,<9",
     "uwsgi>=2.0.31,<2.1",
-    "volucra-django-base>=0.1.0,<0.2",
+    "volucra-django-base>=0.2.1,<0.3",
 ]
 
 [dependency-groups]
